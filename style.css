@@ -1,0 +1,135 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    #con {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+    
+    body {
+        background-image: url(img.jpeg);
+        background-size: cover;
+    }
+    
+    #boxx {
+        background-color: white;
+        height: 410px;
+        width: 350px;
+        border-radius: 5px;
+        border: 1px solid black;
+    }
+    
+    .adj {
+        margin-top: 40px;
+    }
+    
+    p {
+        margin-bottom: 10px;
+        margin-left: 40px;
+    }
+    
+    h1 {
+        font-size: xx-large;
+        margin-left: 40px;
+        margin-top: 5px;
+    }
+    
+    .input {
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    .size {
+        height: 30px;
+        width: 280px;
+        padding-left: 10px;
+        border-radius: 5px;
+        border: 1px solid black;
+    }
+    
+    #check {
+        text-align: center;
+        margin-left: 26px;
+    }
+    
+    b {
+        font-size: smaller;
+        margin-left: 6px;
+    }
+    
+    #check {
+        margin-left: 18px;
+    }
+    
+    #sp {
+        margin-left: 40px;
+        font-size: 13px;
+    }
+    
+    .butt {
+        text-align: center;
+    }
+    
+    #ad {
+        width: 280px;
+        height: 30px;
+        background-color: blue;
+        border-style: none;
+        border-radius: 5px;
+    }
+    
+    #ads {
+        width: 280px;
+        height: 30px;
+        border-style: none;
+        border-radius: 5px;
+        font-weight: 600;
+    }
+    
+    i {
+        padding-right: 5px;
+    }
+    
+    #acc {
+        display: inline;
+        text-align: center;
+        margin-left: 70px;
+    }
+    
+    .a {
+        text-decoration: none;
+        color: white;
+        cursor: pointer;
+    }
+    
+    #a {
+        color: black;
+        text-decoration: none;
+    }
+    
+    @media (max-width: 480px) {
+        .size {
+            width: 280px;
+        }
+        #boxx {
+            height: 420px;
+        }
+        #sp {
+            font-size: 11px;
+            position: relative;
+            bottom: 3px;
+        }
+        #b {
+            font-size: 11px;
+            position: relative;
+            bottom: 3px;
+        }
+        #sign {
+            font-size: 13px;
+        }
+    }
